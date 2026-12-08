@@ -1,0 +1,1 @@
+py -3.14 -c "import mir_eval,numpy as np; rI=np.array([[0.0,0.5],[0.6,1.0]]); rP=np.array([220.0,247.0]); eI=rI.copy(); eP=rP.copy(); r=mir_eval.transcription.evaluate(rI,rP,eI,eP); print(type(r)); print(r)"

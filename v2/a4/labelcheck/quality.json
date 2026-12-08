@@ -1,0 +1,485 @@
+{
+ "n": {
+  "train": 30,
+  "dev": 10,
+  "all": 40,
+  "held": 2
+ },
+ "scores": {
+  "old_train": {
+   "COn": 0.5055,
+   "COnP": 0.4473,
+   "COnPOff": 0.318
+  },
+  "new_train": {
+   "COn": 0.494,
+   "COnP": 0.4227,
+   "COnPOff": 0.269
+  },
+  "old_dev": {
+   "COn": 0.5012,
+   "COnP": 0.4505,
+   "COnPOff": 0.3006
+  },
+  "new_dev": {
+   "COn": 0.4324,
+   "COnP": 0.3843,
+   "COnPOff": 0.2319
+  },
+  "old_all": {
+   "COn": 0.5044,
+   "COnP": 0.4481,
+   "COnPOff": 0.3136
+  },
+  "new_all": {
+   "COn": 0.4786,
+   "COnP": 0.4131,
+   "COnPOff": 0.2598
+  }
+ },
+ "notes_per_clip": {
+  "train": {
+   "old_mean_notes": 40.1,
+   "new_mean_notes": 42.63,
+   "human_mean_notes": 59.03
+  },
+  "dev": {
+   "old_mean_notes": 33.2,
+   "new_mean_notes": 33.9,
+   "human_mean_notes": 46.6
+  },
+  "all": {
+   "old_mean_notes": 38.38,
+   "new_mean_notes": 40.45,
+   "human_mean_notes": 55.92
+  }
+ },
+ "median_note_ms": {
+  "old": {
+   "train": 267.5,
+   "dev": 300.0,
+   "all": 270.0
+  },
+  "new": {
+   "train": 295.0,
+   "dev": 317.5,
+   "all": 305.0
+  },
+  "human": {
+   "train": 217.7,
+   "dev": 235.1,
+   "all": 220.6
+  }
+ },
+ "held_tone_like_clips": [
+  "vocadito_12",
+  "vocadito_37"
+ ],
+ "held_tone_notes_per_clip": {
+  "old": 23.0,
+  "new": 33.5,
+  "human": 39.0
+ },
+ "per_clip": {
+  "vocadito_1": {
+   "split": "train",
+   "human_notes": 59,
+   "old_notes": 46,
+   "new_notes": 54,
+   "human_median_ms": 319.3,
+   "old_median_ms": 395.0,
+   "new_median_ms": 395.0,
+   "held_tone_like": false
+  },
+  "vocadito_10": {
+   "split": "train",
+   "human_notes": 35,
+   "old_notes": 18,
+   "new_notes": 21,
+   "human_median_ms": 157.3,
+   "old_median_ms": 265.0,
+   "new_median_ms": 240.0,
+   "held_tone_like": false
+  },
+  "vocadito_11": {
+   "split": "train",
+   "human_notes": 37,
+   "old_notes": 22,
+   "new_notes": 26,
+   "human_median_ms": 226.4,
+   "old_median_ms": 320.0,
+   "new_median_ms": 325.0,
+   "held_tone_like": false
+  },
+  "vocadito_12": {
+   "split": "dev",
+   "human_notes": 27,
+   "old_notes": 19,
+   "new_notes": 23,
+   "human_median_ms": 388.9,
+   "old_median_ms": 480.0,
+   "new_median_ms": 480.0,
+   "held_tone_like": true
+  },
+  "vocadito_13": {
+   "split": "train",
+   "human_notes": 74,
+   "old_notes": 59,
+   "new_notes": 52,
+   "human_median_ms": 161.4,
+   "old_median_ms": 240.0,
+   "new_median_ms": 300.0,
+   "held_tone_like": false
+  },
+  "vocadito_14": {
+   "split": "train",
+   "human_notes": 34,
+   "old_notes": 20,
+   "new_notes": 24,
+   "human_median_ms": 249.1,
+   "old_median_ms": 290.0,
+   "new_median_ms": 455.0,
+   "held_tone_like": false
+  },
+  "vocadito_15": {
+   "split": "train",
+   "human_notes": 47,
+   "old_notes": 35,
+   "new_notes": 38,
+   "human_median_ms": 259.0,
+   "old_median_ms": 310.0,
+   "new_median_ms": 310.0,
+   "held_tone_like": false
+  },
+  "vocadito_16": {
+   "split": "dev",
+   "human_notes": 47,
+   "old_notes": 35,
+   "new_notes": 39,
+   "human_median_ms": 255.4,
+   "old_median_ms": 310.0,
+   "new_median_ms": 320.0,
+   "held_tone_like": false
+  },
+  "vocadito_17": {
+   "split": "train",
+   "human_notes": 54,
+   "old_notes": 33,
+   "new_notes": 42,
+   "human_median_ms": 301.9,
+   "old_median_ms": 470.0,
+   "new_median_ms": 400.0,
+   "held_tone_like": false
+  },
+  "vocadito_18": {
+   "split": "train",
+   "human_notes": 45,
+   "old_notes": 25,
+   "new_notes": 40,
+   "human_median_ms": 278.6,
+   "old_median_ms": 270.0,
+   "new_median_ms": 350.0,
+   "held_tone_like": false
+  },
+  "vocadito_19": {
+   "split": "train",
+   "human_notes": 73,
+   "old_notes": 72,
+   "new_notes": 61,
+   "human_median_ms": 209.0,
+   "old_median_ms": 260.0,
+   "new_median_ms": 310.0,
+   "held_tone_like": false
+  },
+  "vocadito_2": {
+   "split": "train",
+   "human_notes": 76,
+   "old_notes": 27,
+   "new_notes": 48,
+   "human_median_ms": 264.1,
+   "old_median_ms": 570.0,
+   "new_median_ms": 500.0,
+   "held_tone_like": false
+  },
+  "vocadito_20": {
+   "split": "dev",
+   "human_notes": 31,
+   "old_notes": 24,
+   "new_notes": 27,
+   "human_median_ms": 145.1,
+   "old_median_ms": 240.0,
+   "new_median_ms": 240.0,
+   "held_tone_like": false
+  },
+  "vocadito_21": {
+   "split": "train",
+   "human_notes": 97,
+   "old_notes": 50,
+   "new_notes": 48,
+   "human_median_ms": 150.9,
+   "old_median_ms": 250.0,
+   "new_median_ms": 250.0,
+   "held_tone_like": false
+  },
+  "vocadito_22": {
+   "split": "train",
+   "human_notes": 45,
+   "old_notes": 31,
+   "new_notes": 37,
+   "human_median_ms": 197.4,
+   "old_median_ms": 210.0,
+   "new_median_ms": 280.0,
+   "held_tone_like": false
+  },
+  "vocadito_23": {
+   "split": "train",
+   "human_notes": 53,
+   "old_notes": 41,
+   "new_notes": 39,
+   "human_median_ms": 197.4,
+   "old_median_ms": 240.0,
+   "new_median_ms": 270.0,
+   "held_tone_like": false
+  },
+  "vocadito_24": {
+   "split": "dev",
+   "human_notes": 39,
+   "old_notes": 31,
+   "new_notes": 22,
+   "human_median_ms": 255.4,
+   "old_median_ms": 400.0,
+   "new_median_ms": 480.0,
+   "held_tone_like": false
+  },
+  "vocadito_25": {
+   "split": "train",
+   "human_notes": 38,
+   "old_notes": 20,
+   "new_notes": 32,
+   "human_median_ms": 269.9,
+   "old_median_ms": 305.0,
+   "new_median_ms": 325.0,
+   "held_tone_like": false
+  },
+  "vocadito_26": {
+   "split": "train",
+   "human_notes": 73,
+   "old_notes": 48,
+   "new_notes": 41,
+   "human_median_ms": 114.4,
+   "old_median_ms": 160.0,
+   "new_median_ms": 240.0,
+   "held_tone_like": false
+  },
+  "vocadito_27": {
+   "split": "train",
+   "human_notes": 34,
+   "old_notes": 27,
+   "new_notes": 24,
+   "human_median_ms": 252.5,
+   "old_median_ms": 310.0,
+   "new_median_ms": 390.0,
+   "held_tone_like": false
+  },
+  "vocadito_28": {
+   "split": "dev",
+   "human_notes": 44,
+   "old_notes": 29,
+   "new_notes": 29,
+   "human_median_ms": 170.1,
+   "old_median_ms": 200.0,
+   "new_median_ms": 280.0,
+   "held_tone_like": false
+  },
+  "vocadito_29": {
+   "split": "train",
+   "human_notes": 36,
+   "old_notes": 23,
+   "new_notes": 28,
+   "human_median_ms": 229.8,
+   "old_median_ms": 200.0,
+   "new_median_ms": 245.0,
+   "held_tone_like": false
+  },
+  "vocadito_3": {
+   "split": "train",
+   "human_notes": 51,
+   "old_notes": 37,
+   "new_notes": 39,
+   "human_median_ms": 261.2,
+   "old_median_ms": 320.0,
+   "new_median_ms": 330.0,
+   "held_tone_like": false
+  },
+  "vocadito_30": {
+   "split": "train",
+   "human_notes": 58,
+   "old_notes": 41,
+   "new_notes": 33,
+   "human_median_ms": 116.1,
+   "old_median_ms": 190.0,
+   "new_median_ms": 250.0,
+   "held_tone_like": false
+  },
+  "vocadito_31": {
+   "split": "train",
+   "human_notes": 47,
+   "old_notes": 34,
+   "new_notes": 36,
+   "human_median_ms": 162.5,
+   "old_median_ms": 240.0,
+   "new_median_ms": 260.0,
+   "held_tone_like": false
+  },
+  "vocadito_32": {
+   "split": "dev",
+   "human_notes": 57,
+   "old_notes": 26,
+   "new_notes": 35,
+   "human_median_ms": 290.2,
+   "old_median_ms": 405.0,
+   "new_median_ms": 490.0,
+   "held_tone_like": false
+  },
+  "vocadito_33": {
+   "split": "train",
+   "human_notes": 80,
+   "old_notes": 61,
+   "new_notes": 56,
+   "human_median_ms": 226.4,
+   "old_median_ms": 240.0,
+   "new_median_ms": 360.0,
+   "held_tone_like": false
+  },
+  "vocadito_34": {
+   "split": "train",
+   "human_notes": 89,
+   "old_notes": 75,
+   "new_notes": 64,
+   "human_median_ms": 162.5,
+   "old_median_ms": 160.0,
+   "new_median_ms": 235.0,
+   "held_tone_like": false
+  },
+  "vocadito_35": {
+   "split": "train",
+   "human_notes": 37,
+   "old_notes": 40,
+   "new_notes": 37,
+   "human_median_ms": 255.4,
+   "old_median_ms": 230.0,
+   "new_median_ms": 270.0,
+   "held_tone_like": false
+  },
+  "vocadito_36": {
+   "split": "dev",
+   "human_notes": 67,
+   "old_notes": 65,
+   "new_notes": 56,
+   "human_median_ms": 185.8,
+   "old_median_ms": 230.0,
+   "new_median_ms": 300.0,
+   "held_tone_like": false
+  },
+  "vocadito_37": {
+   "split": "train",
+   "human_notes": 51,
+   "old_notes": 27,
+   "new_notes": 44,
+   "human_median_ms": 499.2,
+   "old_median_ms": 640.0,
+   "new_median_ms": 695.0,
+   "held_tone_like": true
+  },
+  "vocadito_38": {
+   "split": "train",
+   "human_notes": 78,
+   "old_notes": 59,
+   "new_notes": 61,
+   "human_median_ms": 147.7,
+   "old_median_ms": 270.0,
+   "new_median_ms": 290.0,
+   "held_tone_like": false
+  },
+  "vocadito_39": {
+   "split": "train",
+   "human_notes": 92,
+   "old_notes": 50,
+   "new_notes": 61,
+   "human_median_ms": 208.4,
+   "old_median_ms": 300.0,
+   "new_median_ms": 320.0,
+   "held_tone_like": false
+  },
+  "vocadito_4": {
+   "split": "dev",
+   "human_notes": 69,
+   "old_notes": 37,
+   "new_notes": 41,
+   "human_median_ms": 168.3,
+   "old_median_ms": 240.0,
+   "new_median_ms": 250.0,
+   "held_tone_like": false
+  },
+  "vocadito_40": {
+   "split": "dev",
+   "human_notes": 45,
+   "old_notes": 33,
+   "new_notes": 38,
+   "human_median_ms": 255.4,
+   "old_median_ms": 290.0,
+   "new_median_ms": 315.0,
+   "held_tone_like": false
+  },
+  "vocadito_5": {
+   "split": "train",
+   "human_notes": 96,
+   "old_notes": 60,
+   "new_notes": 58,
+   "human_median_ms": 143.8,
+   "old_median_ms": 225.0,
+   "new_median_ms": 280.0,
+   "held_tone_like": false
+  },
+  "vocadito_6": {
+   "split": "train",
+   "human_notes": 73,
+   "old_notes": 44,
+   "new_notes": 53,
+   "human_median_ms": 174.2,
+   "old_median_ms": 280.0,
+   "new_median_ms": 280.0,
+   "held_tone_like": false
+  },
+  "vocadito_7": {
+   "split": "train",
+   "human_notes": 47,
+   "old_notes": 33,
+   "new_notes": 35,
+   "human_median_ms": 267.0,
+   "old_median_ms": 360.0,
+   "new_median_ms": 270.0,
+   "held_tone_like": false
+  },
+  "vocadito_8": {
+   "split": "dev",
+   "human_notes": 40,
+   "old_notes": 33,
+   "new_notes": 29,
+   "human_median_ms": 214.8,
+   "old_median_ms": 330.0,
+   "new_median_ms": 330.0,
+   "held_tone_like": false
+  },
+  "vocadito_9": {
+   "split": "train",
+   "human_notes": 62,
+   "old_notes": 45,
+   "new_notes": 47,
+   "human_median_ms": 171.2,
+   "old_median_ms": 240.0,
+   "new_median_ms": 270.0,
+   "held_tone_like": false
+  }
+ }
+}

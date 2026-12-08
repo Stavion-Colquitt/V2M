@@ -1,0 +1,14 @@
+﻿# data, audio, features, checkpoints and run output stay local
+data/
+runs/
+logs/
+**/clips/
+*.npz
+*.pt
+*.pth
+*.onnx
+*.wav
+*.flac
+*.mp3
+__pycache__/
+*.pyc
